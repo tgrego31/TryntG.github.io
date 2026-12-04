@@ -175,15 +175,10 @@ Overall, I think the biggest thing I learned is that **good code isn't just abou
 
 ---
 
-## References
 
-- [Study Spottah GitHub Repository](https://github.com/Consonant-Soup/Study-spottah)
-- [Refactoring.Guru — Design Patterns](https://refactoring.guru/design-patterns)
-- [React Documentation — Passing Props to Components](https://react.dev/learn/passing-props-to-a-component)
-- [React Documentation — Composition vs. Inheritance](https://legacy.reactjs.org/docs/composition-vs-inheritance.html)
 
 ---
 
 ## AI Use
 
-I used ChatGPT to help me research design patterns, review examples from our Study Spottah project, organize my ideas, and draft this essay. I also used it to improve the grammar and flow of my writing. The project examples are based on our team's actual code, and I reviewed the explanations to better understand how design patterns relate to what we have been learning in ICS 314.
+I used ChatGPT to help me research design patterns, review examples from our Study Spottah project, and organize my ideas. I also used it to improve the grammar and flow of my writing. The project examples are based on our team's actual code, and I reviewed the explanations to better understand how design patterns relate to what we have been learning in ICS 314.
