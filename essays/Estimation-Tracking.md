@@ -31,7 +31,7 @@ The biggest surprise for me was how often a task involved more than the one thin
 
 ## Making a Guess Before Writing the Code
 
-For our project, we used estimate ranges on our issue board, including **20–30 minutes, 40–75 minutes, and 90–120 minutes**. The idea was to choose a range based on how big or complicated we thought the task would be.
+For our project, we used estimate ranges on our issue board, including 20–30 minutes, 40–75 minutes, and 90–120 minutes. The idea was to choose a range based on how big or complicated we thought the task would be.
 
 For example, putting together the initial Transit page mockup seemed like a medium-sized task. I wasn't connecting live data yet, so I expected most of the work to involve the map, layout, and stop information. We estimated it in the 40–75 minute range, but the recorded work added up to **80 minutes**.
 
@@ -43,7 +43,7 @@ I think the problem with my early estimates was that I pictured the main coding 
 
 ## The Icon Change That Took Longer Than Expected
 
-One of the clearest examples was the Milestone 3 task to change the Transit map's stop icons. On the board, it was estimated at **20–30 minutes**, but our effort report shows **70 minutes** of work: **50 minutes coding** and **20 minutes non-coding**.
+One of the clearest examples was the Milestone 3 task to change the Transit map's stop icons. On the board, it was estimated at 20–30 minutes, but our effort report shows 70 minutes** of work: 50 minutes coding and 20 minutes non-coding.
 
 At first, changing an icon sounds simple. You replace the old image and you're done. But on a Leaflet map, the marker also needs to be the right size and line up with the actual stop. If it is too big or in the wrong place, the map becomes confusing even if the icon looks better.
 
@@ -71,7 +71,7 @@ I think having a wrong estimate is still better than having no estimate at all, 
 
 Our team kept an effort report organized by milestone and GitHub issue. It recorded the estimated range, actual range, coding minutes, non-coding minutes, and whether the task was finished. That was useful because it gave us more than just a list of completed features.
 
-For the seven issues assigned specifically to `tgrego31`, the report adds up to **560 minutes**, or **9 hours and 20 minutes**. Of that, **420 minutes were coding** and **140 minutes were non-coding**.
+For the seven issues assigned to my part `tgrego31`, the report adds up to **560 minutes**, or **9 hours and 20 minutes**. Of that, **420 minutes were coding** and **140 minutes were non-coding**.
 
 I thought separating those two categories was useful. TheBus integration, for example, recorded **50 minutes coding** and **10 minutes non-coding**, while the Rainbow Shuttle task recorded **70 minutes coding** and **20 minutes non-coding**. It showed me that reading information, figuring out the approach, and checking the result all take time too.
 
