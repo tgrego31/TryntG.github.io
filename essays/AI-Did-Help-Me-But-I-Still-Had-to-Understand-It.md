@@ -11,7 +11,9 @@ labels:
   - Reflection
 ---
 
-<img width="800" alt="Illustration of a college student working on code with an AI assistant and a campus study spot map" src="../images/ics314-ai-reflection.png" />
+
+<img width="800" alt="Illustration of a student using AI for software engineering at UH Manoa" src="../img/ics314-ai-reflection.png" />
+
 
 # AI Helped Me Build It, But I Still Had to Understand It
 
