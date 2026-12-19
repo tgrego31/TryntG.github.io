@@ -1,106 +1,41 @@
-{
-  "basics": {
-    "name": "Trynt Gregory",
-    "label": "Student",
-    "picture": "https://github.com/user-attachments/assets/7e76dcfd-be67-446b-9f88-280d40b60e4a",
-    "email": "trynt.gregory@gmail.com",
-    "phone": "",
-    "website": "https://tgrego31.github.io/TryntG.github.io/",
-    "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii. I expect to graduate in Spring 2027.",
-    "location": {
-      "address": "",
-      "postalCode": "96822",
-      "city": "Honolulu",
-      "countryCode": "USA",
-      "region": "Hawaii"
-    },
-    "profiles": [
-      {
-        "network": "github",
-        "username": "tgrego31",
-        "url": "https://github.com/tgrego31"
-      },
-      {
-        "network": "linkedin",
-        "username": "Trynt Gregory",
-        "url": "https://www.linkedin.com/in/trynt-gregory-6a9522427"
-      }
-    ]
-  },
-  "interests": [
-    {
-      "name": "Cybersecurity"
-    },
-    {
-      "name": "Network Engineering"
-    },
-    {
-      "name": "IT Resolution"
-    },
-    {
-      "name": "Cloud Infrastructure"
-    },
-    {
-      "name": "3D Graphics"
     }
   ],
-  "skills": [
+  "volunteer": [
     {
-      "name": "Languages and Frameworks",
-      "keywords": [
-        "C",
-        "C++",
-        "Java",
-        "JavaScript",
-        "Assembly",
-        "Common Lisp"
-      ]
-    },
-    {
-      "name": "Toolsets/OS",
-      "keywords": [
-        "macOS",
-        "Ubuntu",
-        "Git/GitHub",
-        "g++",
-        "TI LaunchPad"
-      ]
-    }
-  ],
-  "education": [
-    {
-      "institution": "University of Hawaii, Honolulu, HI",
-      "area": "Computer Science",
-      "studyType": "B.S.",
-      "startDate": "2025-09-01",
-      "endDate": "2027-05-01",
-      "courses": []
-    }
-  ],
-  "work": [
-    {
-      "company": "Disney",
-      "position": "IT Intern",
+      "organization": "Convention Center Cybersecurity Event",
+      "position": "Volunteer Network Monitor",
       "website": "",
-      "startDate": "2026-05-04",
-      "endDate": "2026-08-24",
-      "summary": "Gained hands-on experience with enterprise networking, fiber-optic infrastructure, Aruba wireless systems, device provisioning, and large-scale commercial IT deployments supporting a top hospitality environment.",
+      "summary": "Helped monitor network traffic during a live cybersecurity event and taught younger attendees how to identify issues and understand network flow.",
       "highlights": [
-        "Supported enterprise networking and wireless infrastructure projects.",
-        "Assisted with device provisioning and large-scale commercial IT deployments."
+        "Monitored network activity to help support a secure event environment.",
+        "Explained basic network behavior and troubleshooting to younger attendees."
       ]
     },
     {
-      "company": "Department of Justice",
-      "position": "Cybersecurity/IT Volunteer Assistant",
+      "organization": "Piano Instruction",
+      "position": "Piano Instructor",
       "website": "",
-      "startDate": "2026-01-01",
-      "endDate": "2026-02-28",
-      "summary": "Assisted with upgrading and configuring network infrastructure, including servers and switches. Supported the installation and maintenance of hardware to improve system performance and reliability.",
+      "summary": "Taught beginner piano students and developed lesson plans to help build their musical skills and confidence.",
       "highlights": []
     }
   ],
-  "volunteer": [],
   "awards": [],
-  "references": []
+  "references": [
+    {
+      "name": "Kealoha Kon",
+      "reference": " — Disney IT Manager (contact information available upon request); "
+    },
+    {
+      "name": "Matthew Ogawa",
+      "reference": " — Federal Project Manager (contact information available upon request); "
+    },
+    {
+      "name": "Richard Desjardin",
+      "reference": " — DOD IT Manager (contact information available upon request); "
+    },
+    {
+      "name": "Hanale Burns",
+      "reference": " — Bank of Hawaii Manager (contact information available upon request)"
+    }
+  ]
 }
