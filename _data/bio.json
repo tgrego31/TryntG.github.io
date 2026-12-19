@@ -1,41 +1,42 @@
-    }
-  ],
-  "volunteer": [
+{
+  "basics": {
+    "name": "Trynt Gregory",
+    "label": "Computer Science Student | IT & Cybersecurity",
+    "picture": "https://github.com/user-attachments/assets/7e76dcfd-be67-446b-9f88-280d40b60e4a",
+    "email": "trynt.gregory@gmail.com",
+    "phone": "808-892-7755",
+    "website": "https://tgrego31.github.io/TryntG.github.io/",
+    "summary": "Computer Science student at the University of Hawaiʻi at Mānoa with hands-on experience in enterprise networking, wireless infrastructure, IT troubleshooting, and customer support. Supported technology deployments at Disney's Aulani Resort, assisted with network infrastructure at the Department of Justice, and provided customer service in banking. Interested in cybersecurity, network engineering, and building reliable technology systems.",
+    "location": {
+      "address": "",
+      "postalCode": "96789",
+      "city": "Mililani",
+      "countryCode": "USA",
+      "region": "Hawaii"
+    },
+    "profiles": [
+      {
+        "network": "github",
+        "username": "tgrego31",
+        "url": "https://github.com/tgrego31"
+      },
+      {
+        "network": "linkedin",
+        "username": "Trynt Gregory | LinkedIn",
+        "url": "https://www.linkedin.com/in/trynt-gregory-6a9522427/"
+      }
+    ]
+  },
+  "interests": [
     {
-      "organization": "Convention Center Cybersecurity Event",
-      "position": "Volunteer Network Monitor",
-      "website": "",
-      "summary": "Helped monitor network traffic during a live cybersecurity event and taught younger attendees how to identify issues and understand network flow.",
-      "highlights": [
-        "Monitored network activity to help support a secure event environment.",
-        "Explained basic network behavior and troubleshooting to younger attendees."
-      ]
+      "name": "Cybersecurity"
     },
     {
-      "organization": "Piano Instruction",
-      "position": "Piano Instructor",
-      "website": "",
-      "summary": "Taught beginner piano students and developed lesson plans to help build their musical skills and confidence.",
-      "highlights": []
-    }
-  ],
-  "awards": [],
-  "references": [
-    {
-      "name": "Kealoha Kon",
-      "reference": " — Disney IT Manager (contact information available upon request); "
+      "name": "Network Engineering"
     },
     {
-      "name": "Matthew Ogawa",
-      "reference": " — Federal Project Manager (contact information available upon request); "
+      "name": "IT Troubleshooting and Support"
     },
     {
-      "name": "Richard Desjardin",
-      "reference": " — DOD IT Manager (contact information available upon request); "
+      "name": "Cloud Infrastructure"
     },
-    {
-      "name": "Hanale Burns",
-      "reference": " — Bank of Hawaii Manager (contact information available upon request)"
-    }
-  ]
-}
