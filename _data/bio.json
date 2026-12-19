@@ -40,3 +40,176 @@
     {
       "name": "Cloud Infrastructure"
     },
+    {
+      "name": "Software Engineering"
+    },
+    {
+      "name": "3D Graphics"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming Languages and Frameworks",
+      "keywords": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C",
+        "C++",
+        "Assembly",
+        "Common Lisp",
+        "React",
+        "Next.js",
+        "HTML",
+        "CSS",
+        "Bootstrap 5"
+      ]
+    },
+    {
+      "name": "Networking and Cybersecurity",
+      "keywords": [
+        "Network Monitoring",
+        "Network Traffic Analysis",
+        "Cybersecurity Fundamentals",
+        "Application Security",
+        "Network Troubleshooting",
+        "Aruba Wireless Access Points",
+        "Fiber-Optic Infrastructure",
+        "Optical Network Terminals",
+        "Switch and Server Configuration",
+        "Device Provisioning"
+      ]
+    },
+    {
+      "name": "Tools and Operating Systems",
+      "keywords": [
+        "Git/GitHub",
+        "VS Code",
+        "Windows",
+        "macOS",
+        "Ubuntu",
+        "Prisma",
+        "PostgreSQL",
+        "g++",
+        "TI LaunchPad"
+      ]
+    },
+    {
+      "name": "Professional Skills",
+      "keywords": [
+        "Customer Service",
+        "Technical Support",
+        "Team Collaboration",
+        "Communication",
+        "Teaching and Mentoring",
+        "Time Management",
+        "Problem Solving"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Hawaiʻi at Mānoa, Honolulu, HI",
+      "area": "Computer Science",
+      "studyType": "B.S.",
+      "startDate": "2025-09-01",
+      "endDate": "2027-05-01",
+      "courses": [
+        "ICS 314: Software Engineering",
+        "ICS 241: Discrete Mathematics II",
+        "ICS 111",
+        "ICS 141",
+        "Calculus I"
+      ]
+    },
+    {
+      "institution": "Leeward Community College, Pearl City, HI",
+      "area": "Information and Computer Science",
+      "studyType": "Associate's Degree",
+      "startDate": "2023",
+      "endDate": "2025",
+      "courses": []
+    }
+  ],
+  "work": [
+    {
+      "company": "Disney – Aulani Resort IT Department",
+      "position": "IT Intern",
+      "website": "",
+      "startDate": "2026-05-04",
+      "endDate": "2026-08-24",
+      "summary": "Supported enterprise IT infrastructure refresh projects, including wireless networking, fiber-optic equipment, and device provisioning at Disney's Aulani Resort.",
+      "highlights": [
+        "Supported an enterprise network refresh by replacing 100+ Aruba wireless access points to improve coverage and reliability.",
+        "Decommissioned and upgraded 200+ LG set-top boxes (5500 to 6500 series) and 100+ optical network terminals (ONTs).",
+        "Provisioned and configured 100+ Aruba access points and 200+ LG set-top boxes for deployment and network integration.",
+        "Collaborated with the resort IT team on large-scale commercial networking and hardware upgrades."
+      ]
+    },
+    {
+      "company": "Bank of Hawaii",
+      "position": "Relationship Service Representative",
+      "website": "",
+      "startDate": "2025",
+      "endDate": "Present",
+      "summary": "Provided customer service and handled financial transactions while following banking security and compliance procedures.",
+      "highlights": [
+        "Processed cash, checks, and electronic transactions accurately while following security and compliance procedures.",
+        "Assisted customers with account inquiries, balances, and issue resolution.",
+        "Helped customers use digital banking tools, including mobile apps and online services."
+      ]
+    },
+    {
+      "company": "Department of Justice",
+      "position": "Cybersecurity/IT Volunteer Assistant",
+      "website": "",
+      "startDate": "2026-01-01",
+      "endDate": "2026-02-28",
+      "summary": "Assisted government IT staff with network infrastructure upgrades, hardware maintenance, and troubleshooting.",
+      "highlights": [
+        "Assisted with upgrading and configuring network infrastructure, including servers and switches.",
+        "Supported hardware installation and maintenance to improve system reliability.",
+        "Worked with IT staff to troubleshoot connectivity and system issues."
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Convention Center Cybersecurity Event",
+      "position": "Volunteer Network Monitor",
+      "website": "",
+      "summary": "Helped monitor network traffic during a live cybersecurity event and taught younger attendees how to identify issues and understand network flow.",
+      "highlights": [
+        "Monitored network activity to help support a secure event environment.",
+        "Explained basic network behavior and troubleshooting to younger attendees."
+      ]
+    },
+    {
+      "organization": "Piano Instruction",
+      "position": "Piano Instructor",
+      "website": "",
+      "summary": "Taught beginner piano students and developed lesson plans to help build their musical skills and confidence.",
+      "highlights": []
+    }
+  ],
+  "awards": [],
+  "references": [
+    {
+      "name": "Kealoha Kon",
+      "reference": " — Disney IT Manager (contact information available upon request); "
+    },
+    {
+      "name": "Matthew Ogawa",
+      "reference": " — Federal Project Manager (contact information available upon request); "
+    },
+    {
+      "name": "Richard Desjardin",
+      "reference": " — DOD IT Manager (contact information available upon request); "
+    },
+    {
+      "name": "Hanale Burns",
+      "reference": " — Bank of Hawaii Manager (contact information available upon request)"
+    }
+  ]
+}
