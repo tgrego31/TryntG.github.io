@@ -2,7 +2,7 @@
 ---
 layout: project
 type: project
-image: img/study-spottah/study-spottah-square.png
+image: img/Study-Spottah/study-spottah-square.png
 title: "Study Spottah"
 date: 2026
 published: true
