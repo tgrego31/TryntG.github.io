@@ -17,7 +17,7 @@ labels:
 summary: "A team project built for UH Mānoa students to find study spots, schedule study sessions, and explore TheBus and Rainbow Shuttle stops around campus."
 ---
 
-<img width="700" alt="Study Spottah Homepage" src="../img/study-spottah/home-preview.png" />
+<img width="700" alt="Study Spottah Homepage" src="../img/Study-Spottah/home-preview.png" />
 
 Study Spottah is a website that my team and I developed for our ICS 314 Software Engineering final project at the University of Hawaiʻi at Mānoa.
 
@@ -35,7 +35,7 @@ For the Transit page, I worked on integrating TheBus arrival information and dis
 
 I also worked on incorporating Rainbow Shuttle locations and improving the map markers so students could more easily identify different transportation options.
 
-<img width="700" alt="Study Spottah Transit Page" src="../img/study-spottah/transit-preview.png" />
+<img width="700" alt="Study Spottah Transit Page" src="../img/Study-Spottah/transit-preview.png" />
 
 One of the more challenging parts was working with external transportation information. I had to better understand how APIs worked and how to display information in a way that was understandable to students.
 
